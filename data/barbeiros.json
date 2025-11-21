@@ -1,0 +1,5 @@
+[
+    { "id": 1, "nome": "Carlos", "status": "Disponível" },
+    { "id": 2, "nome": "João", "status": "Disponível" },
+    { "id": 3, "nome": "Pedro", "status": "Indisponível" }
+]
